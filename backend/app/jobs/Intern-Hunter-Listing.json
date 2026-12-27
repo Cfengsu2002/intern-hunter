@@ -2,75 +2,6 @@
   {
     "source": "Simplify",
     "category": "AI/ML/Data",
-    "company_name": "Inizio",
-    "id": "68aa4029-d995-4953-852c-bee307741639",
-    "title": "Data and Analytics Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1777645261,
-    "date_posted": 1777645103,
-    "url": "https://job-boards.greenhouse.io/inizio/jobs/7874161",
-    "locations": [
-      "Manchester, UK"
-    ],
-    "company_url": "https://simplify.jobs/c/Inizio",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Quant",
-    "company_name": "Fifth Third Bank",
-    "id": "faabaf0b-2bd6-4085-a57c-bf1a382ffa01",
-    "title": "Sales and Trading Intern - Sales and Trading",
-    "active": false,
-    "terms": [
-      "Summer 2027"
-    ],
-    "date_updated": 1777644656,
-    "date_posted": 1777644360,
-    "url": "https://fifththird.wd5.myworkdayjobs.com/en-US/53careers/job/Cincinnati-OH/Summer-2027-Intern---Sales-and-Trading_R67914",
-    "locations": [
-      "Cincinnati, OH"
-    ],
-    "company_url": "https://simplify.jobs/c/Fifth-Third-Bank",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Welocalize",
-    "id": "f888ed06-3182-4e4f-94b4-7763ee515470",
-    "title": "Data Science Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1777644361,
-    "date_posted": 1777644253,
-    "url": "https://welocalize.wd1.myworkdayjobs.com/welocalize/job/US-remote/Data-Science-Intern_R0007663",
-    "locations": [
-      "Remote in USA"
-    ],
-    "company_url": "https://simplify.jobs/c/Welocalize",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
     "company_name": "GE Vernova",
     "id": "df046c48-0da9-404e-a9bb-aee5b779cdcf",
     "title": "GE Vernova GenAI Intern",
@@ -228406,7 +228337,7 @@
     "company_name": "Lyft",
     "id": "c7c17455-a74b-4c94-b5fd-3e46dc9867de",
     "title": "Applied Scientist Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -442493,5 +442424,26 @@
       "Bachelor's",
       "Master's"
     ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Quant",
+    "company_name": "Dare",
+    "id": "f5efc1f1-3533-4b9f-aa9b-818d5aff2407",
+    "title": "Trading Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798383986,
+    "date_posted": 1796827121,
+    "url": "https://careers.dare.global/jobs/8862519-trading-summer-internship-2027?ats=teamtailor",
+    "locations": [
+      "London, UK"
+    ],
+    "company_url": "https://simplify.jobs/c/DareGlobal",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": []
   }
 ]
